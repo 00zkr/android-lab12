@@ -1,0 +1,18 @@
+com.example.lab12
+color accent
+color brand
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable panel
+id demoMarker
+id map
+id requestPermission
+id status
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string google_maps_key
+style Theme_Lab12
+xml backup_rules
+xml data_extraction_rules
