@@ -4,9 +4,9 @@ GPS Map Markers is a compact Google Maps Android app that listens for location u
 
 ## Screenshots
 
-![Map ready](docs/screenshots/map-ready.png)
+<img width="300" alt="map-ready" src="https://github.com/user-attachments/assets/00e8c43c-5db7-4d68-a4f3-2b88ad1b742e" />
+<img width="300" alt="demo-marker" src="https://github.com/user-attachments/assets/ddb969f0-cea2-4f69-b5c1-c2569e7c9994" />
 
-![Demo marker](docs/screenshots/demo-marker.png)
 
 ## Overview
 
